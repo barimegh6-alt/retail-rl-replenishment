@@ -28,3 +28,6 @@ evaluation/plots/
 
 # Python cache
 .pytest_cache/
+
+# Generated PPO test model
+training/ppo_test_model.zip
