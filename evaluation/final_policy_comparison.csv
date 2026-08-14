@@ -1,0 +1,6 @@
+policy,average_reward,average_stockout_rate,average_inventory,average_total_ordered,stockout_rate_percent,average_ordered_per_day
+fixed_order,-17000.7208,0.4934,104.5545,1425.0,49.3421,5.0
+no_order,-15904.5917,0.7804,0.9038,0.0,78.0409,0.0
+s_S,-9987.5042,0.3792,10.3225,4138.125,37.924,14.5197
+PPO_v3,-7995.2,0.1787,40.3542,6082.7083,17.8655,21.3428
+PPO_v4,-6421.4875,0.026,72.558,7786.3333,2.6023,27.3205

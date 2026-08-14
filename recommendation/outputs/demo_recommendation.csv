@@ -1,0 +1,2 @@
+series_id,date,inventory,lag_1,lag_7,rolling_7d,rolling_28d,sell_price,promotion,snap,day_of_week,recommended_order,stockout_risk,inventory_coverage,demand_trend,explanation
+FOODS_2_152_TX_1,2016-04-24,29.0,2.0,1.0,3.2857142857142856,3.642857142857143,2.22,0.0,0.0,6.0,3,LOW,9.73913043478261,STABLE,PPO recommends ordering 3 units.

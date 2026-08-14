@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Raw / processed datasets
+data/raw/
+data/processed/
+
+# Generated evaluation outputs
+evaluation/business_kpis/
+evaluation/shap/
+evaluation/sustainability/
+evaluation/scenarios/
+evaluation/failure_analysis/
+evaluation/pareto/
+evaluation/plots/
+
+# Local databases
+*.db
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+
+# Python cache
+.pytest_cache/

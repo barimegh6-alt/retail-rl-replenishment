@@ -1,0 +1,2 @@
+series_id,date,inventory,lag_1,lag_7,rolling_7d,rolling_28d,sell_price,promotion,snap,day_of_week,recommended_order,stockout_risk,inventory_coverage,demand_trend,explanation
+FOODS_3_090_CA_3,2016-04-24,0.0,139.0,204.0,119.28571428571428,113.28571428571428,1.6,0.0,0.0,6.0,7,CRITICAL,0.050359712230215826,STABLE,Current inventory is below recent weekly demand. The latest demand observation is above the long-term average. PPO recommends ordering 7 units.

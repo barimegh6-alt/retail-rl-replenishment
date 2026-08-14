@@ -1,0 +1,2 @@
+holding_cost,stockout_cost,order_cost,initial_inventory,max_order_quantity,best_objective,completed_trials,representative_series
+0.012891082123196597,2.5762989812357406,0.012388474551618803,17,75,187.06026222171207,50,FOODS_2_152_TX_1
